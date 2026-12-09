@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Portfolio Website of Apurbo Sutradhar, CST student at Graphic Arts Institute.">
+  <title>Apurbo Sutradhar | Personal Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION BAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <img src="images/logo.svg" alt="AS logo" class="brand-logo">
+        <span class="brand-text">Apurbo<span class="accent">.</span></span>
+      </a>
+
+      <!-- Button that opens the menu on small screens -->
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="home">
+      <div class="glow glow-purple"></div>
+      <div class="glow glow-blue"></div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hello">&lt; Hello, welcome to my portfolio /&gt;</p>
+          <h1>I'm <span class="gradient-text">APURBO SUTRADHAR</span></h1>
+          <h2 class="subtitle">Computer Science Student | Web Development Learner</h2>
+          <p class="intro">
+            I am a diploma student at Graphic Arts Institute. I enjoy learning programming
+            and building websites with HTML, CSS and JavaScript. This portfolio is my
+            college project and shows what I am learning.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <img src="images/profile-illustration.svg" alt="Developer illustration with a laptop" class="profile-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-tag">Who am I</p>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-text">
+            <p>
+              Hello! My name is <strong>Apurbo Sutradhar</strong>. I am a student of
+              <strong>Computer Science and Technology (CST)</strong> at
+              <strong>Graphic Arts Institute</strong>. I am interested in programming
+              and web development, and I am learning how to turn ideas into real websites.
+            </p>
+            <p>
+              I like to learn step by step and practise by making small projects.
+              My goal is to improve my skills every day and become a good web developer in the future.
+            </p>
+          </div>
+
+          <div class="glass-card info-card">
+            <h3>Student Information</h3>
+            <ul class="info-list">
+              <li><span>Name</span><strong>Apurbo Sutradhar</strong></li>
+              <li><span>Roll Number</span><strong>237605</strong></li>
+              <li><span>Department</span><strong>CST</strong></li>
+              <li><span>Institute</span><strong>Graphic Arts Institute</strong></li>
+              <li><span>Interest</span><strong>Programming &amp; Web Development</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-tag">What I use</p>
+          <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+          <p class="section-sub">Tools and languages that I am learning and practising.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-card" style="--c: #f97316;">
+            <img src="images/icon-html.svg" alt="HTML5 icon" class="skill-icon">
+            <h3>HTML5</h3>
+            <p>Structure of web pages</p>
+          </div>
+          <div class="glass-card skill-card" style="--c: #38bdf8;">
+            <img src="images/icon-css.svg" alt="CSS3 icon" class="skill-icon">
+            <h3>CSS3</h3>
+            <p>Styling and layout</p>
+          </div>
+          <div class="glass-card skill-card" style="--c: #facc15;">
+            <img src="images/icon-js.svg" alt="JavaScript icon" class="skill-icon">
+            <h3>JavaScript</h3>
+            <p>Interactive features</p>
+          </div>
+          <div class="glass-card skill-card" style="--c: #3b82f6;">
+            <img src="images/icon-python.svg" alt="Python icon" class="skill-icon">
+            <h3>Python</h3>
+            <p>Basic programming</p>
+          </div>
+          <div class="glass-card skill-card" style="--c: #a855f7;">
+            <img src="images/icon-github.svg" alt="GitHub icon" class="skill-icon">
+            <h3>GitHub</h3>
+            <p>Saving and sharing code</p>
+          </div>
+          <div class="glass-card skill-card" style="--c: #2563eb;">
+            <img src="images/icon-vscode.svg" alt="Visual Studio Code icon" class="skill-icon">
+            <h3>Visual Studio Code</h3>
+            <p>Code editor</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS SECTION ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-tag">My work</p>
+          <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+          <p class="section-sub">Only the Portfolio Website is completed. The other two are sample concepts.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="glass-card project-card">
+            <div class="project-thumb">
+              <img src="images/project-portfolio.svg" alt="Portfolio website thumbnail">
+              <span class="badge badge-done">Completed</span>
+            </div>
+            <div class="project-body">
+              <h3>Personal Portfolio Website</h3>
+              <p>A responsive portfolio website built with HTML, CSS and JavaScript. This is the website you are viewing now.</p>
+              <a href="#home" class="project-link">View Website &rarr;</a>
+            </div>
+          </article>
+
+          <article class="glass-card project-card">
+            <div class="project-thumb">
+              <img src="images/project-music.svg" alt="Music player concept thumbnail">
+              <span class="badge badge-concept">Sample Concept</span>
+            </div>
+            <div class="project-body">
+              <h3>Music Player Concept</h3>
+              <p>An idea for a simple music player page with play, pause and a playlist. Not built yet.</p>
+              <button class="project-link project-btn" data-message="Music Player Concept is only a sample idea. It has not been built yet.">Coming Soon</button>
+            </div>
+          </article>
+
+          <article class="glass-card project-card">
+            <div class="project-thumb">
+              <img src="images/project-calculator.svg" alt="Digital calculator concept thumbnail">
+              <span class="badge badge-concept">Sample Concept</span>
+            </div>
+            <div class="project-body">
+              <h3>Digital Calculator</h3>
+              <p>An idea for a calculator that does basic maths using JavaScript. Not built yet.</p>
+              <button class="project-link project-btn" data-message="Digital Calculator is only a sample idea. It has not been built yet.">Coming Soon</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION SECTION ============ -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-tag">My journey</p>
+          <h2 class="section-title"><span class="gradient-text">Education</span></h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div class="glass-card timeline-card">
+              <span class="status">Currently Studying</span>
+              <h3>Diploma in Computer Science and Technology</h3>
+              <p class="place">Graphic Arts Institute</p>
+              <p>Department: CST &nbsp;|&nbsp; Roll: 237605</p>
+              <p>Learning programming, web development and computer fundamentals.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-tag">Get in touch</p>
+          <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+        </div>
+
+        <div class="contact-wrap">
+          <div class="glass-card contact-info">
+            <h3>Let's talk</h3>
+            <p>You can write a message using the form. I will be happy to hear from you.</p>
+            <p class="demo-note">
+              <strong>Note:</strong> This form is only a front-end demonstration.
+              It does not send real emails unless a backend is added.
+            </p>
+          </div>
+
+          <form class="glass-card contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name">
+              <small class="error" id="nameError"></small>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com">
+              <small class="error" id="emailError"></small>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..."></textarea>
+              <small class="error" id="messageError"></small>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-success" id="formSuccess" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> APURBO SUTRADHAR. All rights reserved.</p>
+      <p class="footer-project">Project: Personal Portfolio Website</p>
+      <a href="#home" class="back-top">&uarr; Back to Top</a>
+    </div>
+  </footer>
+
+  <!-- Small message box used by the "Coming Soon" buttons -->
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
